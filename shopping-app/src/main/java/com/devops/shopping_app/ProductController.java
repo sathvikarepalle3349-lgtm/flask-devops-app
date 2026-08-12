@@ -8,6 +8,6 @@ public class ProductController {
 
     @GetMapping("/")
     public String home() {
-        return "Shopping App is running successfully!";
+        return "Shopping App CI/CD Pipeline is working successfully!";
     }
 }
